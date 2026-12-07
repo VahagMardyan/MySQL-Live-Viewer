@@ -43,7 +43,7 @@ Works with MySQL 8 and MariaDB 10.2+.
 
 3. Open **http://localhost:3000** in your browser.
 
-**On Windows** you can double-click `start.bat` instead of running `npm start`. It shows the current database from `.env` and asks whether to open another one. If you answer **Y**, type the database name; it is saved to `DB_NAME` in `.env` and the server starts with it.
+**On Windows** you can double-click `runner.bat` instead of running `npm start`. It shows the current database from `.env` and asks whether to open another one. If you answer **Y**, type the database name; it is saved to `DB_NAME` in `.env` and the server starts with it.
 
 ## Usage
 
